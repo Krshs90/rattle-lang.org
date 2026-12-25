@@ -208,10 +208,10 @@
     "url": "https://github.com/Krshs90/rattle-guard",
     "category": "tools",
     "author": "Krish Shah (@Krshs90)",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "tag": "TCB Auditor",
     "status": "tooling",
-    "description": "Zero-dependency Rust CLI, GitHub Action, and browser auditor (krshs90.github.io/rattle-guard) checking .rt, .antt, Bazel, and verdict files against 13 THREAT_MODEL.md rules (vacuous contracts, proved = False, FFI, axioms, holes, unsafe) with SARIF/HTML output and a Dec 22 audit of 95 community repos. Static analysis only (does not run AnTT)."
+    "description": "Zero-dependency Rust CLI (crates.io), MCP server, Claude Code plugin, GitHub Action, and browser auditor + Contract Lab (krshs90.github.io/rattle-guard) with 29 rules covering Rattle's misleading-contracts list. `rattle-guard passes` prints concrete wrong answers a contract accepts (19,632 answers proved by AnTT on random claims); its scoring rule is proved in Rattle (proved/score), and docs/accuracy.md lists 39 misleading cases including misses. Static analysis only (does not replace AnTT)."
   },
   {
     "title": "reachjalil/lemmadb",
